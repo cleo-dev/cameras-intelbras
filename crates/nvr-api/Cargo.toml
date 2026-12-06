@@ -1,0 +1,16 @@
+[package]
+name = "nvr-api"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+thiserror.workspace = true
+tracing.workspace = true
+percent-encoding.workspace = true
+reqwest = { version = "0.13", default-features = false, features = ["blocking"] }
+digest_auth = "0.3"
+
+[dev-dependencies]
+rpassword = "7"
+anyhow.workspace = true

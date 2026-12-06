@@ -1,0 +1,18 @@
+[package]
+name = "video"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+nvr-api.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+parking_lot.workspace = true
+ffmpeg-next = { version = "9.1", default-features = false, features = ["codec", "format", "software-scaling"] }
+
+[dev-dependencies]
+anyhow.workspace = true
+rpassword = "7"
+sysinfo = "0.40"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }

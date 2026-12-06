@@ -1,0 +1,10 @@
+/target
+/third_party
+*.jpg
+!crates/**/tests/fixtures/*.jpg
+# Segredos e arquivos locais
+.env
+*.pem
+*.key
+.claude/
+CLAUDE.md

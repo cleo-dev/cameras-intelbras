@@ -1,0 +1,17 @@
+[workspace]
+resolver = "3"
+members = ["crates/nvr-api", "crates/video", "crates/app"]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "MIT"
+
+[workspace.dependencies]
+nvr-api = { path = "crates/nvr-api" }
+video = { path = "crates/video" }
+thiserror = "2"
+anyhow = "1"
+tracing = "0.1"
+parking_lot = "0.13"
+percent-encoding = "2"
